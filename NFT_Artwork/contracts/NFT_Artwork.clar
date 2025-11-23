@@ -243,7 +243,6 @@
         (ok token-id)
     )
 )
-
 ;; Transfer artwork with provenance tracking
 (define-public (transfer-artwork (token-id uint) (recipient principal))
     (let

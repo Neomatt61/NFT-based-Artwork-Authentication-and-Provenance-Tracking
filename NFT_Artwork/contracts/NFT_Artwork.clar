@@ -48,7 +48,6 @@
         total-artworks: uint
     }
 )
-
 ;; Provenance tracking - complete ownership history
 (define-map provenance-records
     { event-id: uint }

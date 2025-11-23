@@ -365,7 +365,6 @@
         (ok new-report-id)
     )
 )
-
 ;; Revoke artist verification (admin only)
 (define-public (revoke-artist (artist principal))
     (let

@@ -380,7 +380,6 @@
         ))
     )
 )
-
 ;; Get artwork authenticity status
 (define-read-only (verify-authenticity (token-id uint))
     (match (map-get? artworks { token-id: token-id })

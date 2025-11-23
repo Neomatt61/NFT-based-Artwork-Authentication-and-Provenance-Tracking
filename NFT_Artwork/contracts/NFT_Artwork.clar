@@ -333,7 +333,6 @@
         (ok true)
     )
 )
-
 ;; Add condition report
 (define-public (add-condition-report
     (token-id uint)

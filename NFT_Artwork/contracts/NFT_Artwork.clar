@@ -21,7 +21,6 @@
 (define-non-fungible-token artwork-nft uint)
 
 ;; Data Maps
-
 ;; Core artwork metadata
 (define-map artworks
     { token-id: uint }

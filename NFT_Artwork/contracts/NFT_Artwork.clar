@@ -175,7 +175,6 @@
 )
 
 ;; Public functions
-
 ;; Register a verified artist
 (define-public (register-artist (artist principal) (name (string-ascii 100)))
     (begin

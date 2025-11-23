@@ -77,7 +77,6 @@
         is-active: bool
     }
 )
-
 ;; Artwork condition reports
 (define-map condition-reports
     { token-id: uint, report-id: uint }

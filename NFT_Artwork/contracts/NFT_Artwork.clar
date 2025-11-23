@@ -284,7 +284,6 @@
         ))
     )
 )
-
 ;; Cancel listing
 (define-public (cancel-listing (token-id uint))
     (let
